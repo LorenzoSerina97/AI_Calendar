@@ -34,8 +34,8 @@ Nessuna dipendenza cloud. Tutto gira in locale.
 ### Installazione
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/motion-similar.git
-cd motion-similar
+git clone https://github.com/YOUR_USERNAME/AI_Calendar.git
+cd AI_Calendar
 
 python -m venv .venv
 
