@@ -1,4 +1,4 @@
-# Motion Similar
+# AI Calendar
 
 Sistema locale di produttività personale con gestione task, progetti e calendario settimanale con auto-scheduling intelligente.
 
